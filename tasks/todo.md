@@ -35,13 +35,13 @@ Source spec: [spec/SPEC-pdf-question-answering.md](../spec/SPEC-pdf-question-ans
 **Description:** Create the React/TypeScript/Vite package foundation, lock dependencies, and configure Vite, TypeScript, Vitest, coverage, and lint scripts.
 
 **Acceptance criteria:**
-- [ ] Frontend dependencies install reproducibly from the committed lockfile.
-- [ ] Package scripts exist for dev, build, test, and lint; Vitest is configured with the V8 coverage provider and the 80% target.
-- [ ] Frontend uses the specified React and Vite stack without embedding backend secrets.
+- [x] Frontend dependencies install reproducibly from the committed lockfile.
+- [x] Package scripts exist for dev, build, test, and lint; Vitest is configured with the V8 coverage provider and the 80% target.
+- [x] Frontend uses the specified React and Vite stack without embedding backend secrets.
 
 **Verification:**
-- [ ] `cd frontend && npm ci`
-- [ ] `cd frontend && npm run`
+- [x] `cd frontend && npm ci`
+- [x] `cd frontend && npm run`
 
 **Dependencies:** None; can be done in parallel with Task 1 if file ownership stays separate.
 
