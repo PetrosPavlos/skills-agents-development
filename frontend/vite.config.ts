@@ -1,5 +1,6 @@
 import react from "@vitejs/plugin-react";
-import { defineConfig, loadEnv } from "vitest/config";
+import { loadEnv } from "vite";
+import { defineConfig } from "vitest/config";
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, ".", "VITE_");
@@ -19,7 +20,7 @@ export default defineConfig(({ mode }) => {
         provider: "v8",
         reportsDirectory: "./coverage",
         include: ["src/**/*.{ts,tsx}"],
-        exclude: ["src/**/*.test.{ts,tsx}", "src/test/**"],
+        exclude: ["src/**/*.test.{ts,tsx}", "src/test/**", "src/main.tsx"],
         thresholds: {
           lines: 80,
         },

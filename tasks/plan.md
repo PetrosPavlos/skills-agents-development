@@ -23,7 +23,7 @@ Tasks and per-task acceptance/verification checklists are recorded in [tasks/tod
 ### Phase 1: Foundations
 - [x] Task 1: Establish backend configuration, health endpoint, and test/lint tooling.
 - [x] Task 2: Establish frontend dependencies, Vite/Vitest configuration, and scripts.
-- [ ] Task 3: Add the minimal accessible React shell and frontend smoke test.
+- [x] Task 3: Add the minimal accessible React shell and frontend smoke test.
 
 ### Checkpoint: Foundations
 - [ ] Backend health test, frontend tests, lint, and frontend build pass.

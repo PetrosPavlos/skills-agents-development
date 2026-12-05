@@ -58,13 +58,13 @@ Source spec: [spec/SPEC-pdf-question-answering.md](../spec/SPEC-pdf-question-ans
 **Description:** Add the Vite entry point and minimal React app shell, plus test setup and a smoke test so the frontend is buildable before feature work.
 
 **Acceptance criteria:**
-- [ ] Vite serves an accessible app shell with a clear title and initial upload guidance.
-- [ ] A component test verifies the shell renders and frontend test setup works.
-- [ ] The frontend can be built and linted from its directory.
+- [x] Vite serves an accessible app shell with a clear title and initial upload guidance.
+- [x] A component test verifies the shell renders and frontend test setup works.
+- [x] The frontend can be built and linted from its directory.
 
 **Verification:**
-- [ ] `cd frontend && npm run test -- --run --coverage`
-- [ ] `cd frontend && npm run lint && npm run build`
+- [x] `cd frontend && npm run test -- --run --coverage`
+- [x] `cd frontend && npm run lint && npm run build`
 
 **Dependencies:** Task 2.
 
