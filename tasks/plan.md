@@ -26,8 +26,8 @@ Tasks and per-task acceptance/verification checklists are recorded in [tasks/tod
 - [x] Task 3: Add the minimal accessible React shell and frontend smoke test.
 
 ### Checkpoint: Foundations
-- [ ] Backend health test, frontend tests, lint, and frontend build pass.
-- [ ] Backend can start locally and return health; the frontend shell loads successfully.
+- [x] Backend health test, frontend tests, lint, and frontend build pass.
+- [x] Backend can start locally and return health; the frontend shell loads successfully.
 - [ ] Review the scaffold and the upload/question API boundary before feature work.
 
 ### Phase 2: PDF Upload Slice

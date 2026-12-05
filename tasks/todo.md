@@ -78,8 +78,8 @@ Source spec: [spec/SPEC-pdf-question-answering.md](../spec/SPEC-pdf-question-ans
 **Estimated scope:** Medium (5 files).
 
 ### Checkpoint: Foundations
-- [ ] Backend health test, frontend tests, lint, and frontend production build pass.
-- [ ] Backend starts locally and returns health; the frontend shell loads successfully.
+- [x] Backend health test, frontend tests, lint, and frontend production build pass.
+- [x] Backend starts locally and returns health; the frontend shell loads successfully.
 - [ ] Review the app scaffold and proposed HTTP API contract before continuing.
 
 ## Phase 2: PDF Upload Slice
